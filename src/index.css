@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", system-ui, -apple-system, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+
+  --color-espresso-950: #160F0B;
+  --color-espresso-900: #1E140E;
+  --color-espresso-800: #2A1D15;
+  --color-espresso-700: #3D2B20;
+
+  --color-cream-50: #FBF8F3;
+  --color-cream-100: #F5EFE6;
+  --color-cream-200: #EAE0D1;
+  --color-cream-300: #D5C6B3;
+
+  --color-gold-400: #E2BA70;
+  --color-gold-500: #D4A857;
+  --color-gold-600: #B38534;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Safe bottom padding for iPhone home indicator */
+  .pb-safe {
+    padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
+  }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

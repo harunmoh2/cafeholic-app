@@ -1,0 +1,6 @@
+{
+  "name": "CafeHolic - كافيهوليك",
+  "description": "تجربة القهوة المختصة والمشروبات الطازجة في التجمع الخامس - منيو كافيهوليك التفاعلي والطلب المباشر عبر واتساب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
